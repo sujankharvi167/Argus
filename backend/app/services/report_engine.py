@@ -105,7 +105,7 @@ class ReportEngine:
         cleaned = re.sub(r"[^A-Za-z0-9._ -]+", "-", report_name.strip())
         cleaned = re.sub(r"\s+", "_", cleaned).strip(" ._-")
         if not cleaned:
-            cleaned = "NyxTrace_Report"
+            cleaned = "ARGUS_Report"
         return cleaned[:120]
 
     def compatibility(self) -> Dict[str, Optional[str]]:
@@ -348,7 +348,7 @@ class ReportEngine:
             )
         )
         story: List[Any] = [
-            Paragraph("NYXTRACE", styles["BrandTitle"]),
+            Paragraph("ARGUS", styles["BrandTitle"]),
             Paragraph(report_name, styles["Heading1"]),
             Spacer(1, 6),
             Paragraph(
@@ -671,7 +671,7 @@ class ReportEngine:
         def page_number(canvas, doc):
             canvas.saveState()
             canvas.setFont("Helvetica", 8)
-            canvas.drawRightString(A4[0] - 36, 24, f"NyxTrace - Page {doc.page}")
+            canvas.drawRightString(A4[0] - 36, 24, f"ARGUS - Page {doc.page}")
             canvas.restoreState()
 
         output_path.parent.mkdir(parents=True, exist_ok=True)
