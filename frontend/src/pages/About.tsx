@@ -1,5 +1,5 @@
 import React from 'react';
-import { Activity, AlertTriangle } from 'lucide-react';
+import { AlertTriangle } from 'lucide-react';
 import { SectionHeader } from '@/components/ui';
 
 const TECH_STACK = [
@@ -46,20 +46,19 @@ const ROADMAP = [
 export const About: React.FC = () => (
   <div className="max-w-4xl space-y-6">
     <SectionHeader
-      title="About NyxTrace"
-      subtitle="ML-Powered Money Laundering Detection & Intelligence Platform"
+      title="About ARGUS"
+      subtitle="ML Powered Money Laundering Detection and Investigation Platform"
     />
 
     {/* Hero */}
     <div className="card p-8">
       <div className="flex items-start gap-5">
-        <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-brand">
-          <Activity className="w-7 h-7 text-white" />
-        </div>
+        <img src="/argus-icon.svg" alt="ARGUS" className="h-14 w-14 flex-shrink-0" />
         <div>
-          <h2 className="text-xl font-semibold text-ink">NyxTrace</h2>
+          <h2 className="text-xl font-semibold text-ink">ARGUS</h2>
+          <p className="mt-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand">Every Transaction Leaves a Trace.</p>
           <p className="text-muted mt-2 leading-relaxed text-sm">
-            NyxTrace is an intelligent financial investigation platform designed to identify potentially
+            ARGUS is an intelligent financial investigation platform designed to identify potentially
             suspicious financial activities and map how funds move through interconnected transaction networks.
             Built as a professional portfolio project, it demonstrates applied Data Science, Machine Learning,
             Graph Analytics, and Full-Stack Engineering in a FinTech context, targeting Anti-Money Laundering
@@ -79,7 +78,7 @@ export const About: React.FC = () => (
         <div>
           <p className="text-sm font-semibold text-warn mb-2">Important Disclaimer</p>
           <div className="text-xs text-muted leading-relaxed space-y-1.5">
-            <p>NyxTrace is a research and portfolio project. It does not constitute licensed financial or legal advice.</p>
+            <p>ARGUS is a research and portfolio project. It does not constitute licensed financial or legal advice.</p>
             <p>
               Machine learning model outputs indicate{' '}
               <strong className="text-body">statistical suspicion only</strong> and must not be used as
