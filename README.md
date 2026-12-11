@@ -1,242 +1,448 @@
-# NyxTrace
-## ML-Powered Money Laundering Detection & Intelligence
+ 🛡️ ARGUS
+ Machine Learning Powered Money Laundering Detection and Investigation Platform
 
-NyxTrace is an intelligent financial investigation platform designed to identify potentially suspicious financial activities and map how funds move across interconnected transaction networks.
+ Every Transaction Leaves a Trace.
 
-> **Important Disclaimer**: NyxTrace is a research and portfolio project. ML model outputs represent statistical suspicion only and must not be used as the sole basis for any legal or regulatory decision. All flagged transactions require qualified human review.
+ARGUS is a machine learning-powered financial crime intelligence and investigation platform designed to detect potentially illicit cryptocurrency transactions, analyze transaction networks, assess financial risk, and generate structured investigation reports.
 
----
+Combining machine learning, explainable AI, graph analytics, and full-stack engineering, ARGUS provides an integrated environment for financial transaction analysis and investigation workflows.
 
-## Project Status
+> Disclaimer: ARGUS is an academic and portfolio project. Machine learning predictions indicate statistical suspicion, not proof of criminal activity. All results require appropriate human review.
 
-| Stage | Name | Status |
-|-------|------|--------|
-| 1 | Project Foundation | ✅ Complete |
-| 2 | Dataset Processing | ✅ Complete |
-| 3 | Machine Learning | ✅ Complete |
-| 4 | Graph Intelligence | ✅ Complete |
-| 5 | Investigation Intelligence | ✅ Complete |
-| 6 | Finalisation | ✅ Complete |
+ 🚀 Key Features
 
----
+- Transaction Analysis: Dataset upload, preprocessing, model training, and transaction-level predictions.
+- Machine Learning: Supervised classification using multiple machine learning algorithms.
+- Explainable AI: SHAP-based feature attribution for interpreting model predictions.
+- Graph Intelligence: Transaction relationship analysis, network exploration, and path tracing.
+- Money Flow Analysis: Investigation of upstream and downstream transaction relationships.
+- Risk Intelligence: Risk assessment using machine learning predictions and graph-derived evidence.
+- Investigation Management: Structured investigation cases and supporting information.
+- Report Generation: Automated PDF reports for transaction analysis and investigations.
 
-## Technology Stack
 
-| Layer | Technologies |
-|-------|-------------|
-| Frontend | React 18 + TypeScript, Vite, Tailwind CSS, React Router |
-| Backend | Python 3.11+, FastAPI, Pydantic v2, Uvicorn |
-| Data | Pandas, NumPy |
-| ML | Scikit-learn (Logistic Regression, Random Forest, soft-voting ensemble), XGBoost |
-| Explainability | SHAP (TreeSHAP, permutation), feature-ablation fallback |
-| Graph | NetworkX |
-| Visualisation | Recharts, React Flow |
-| Deployment | Vercel (frontend), Render (backend) |
+ 🖥️ Application Screenshots
 
----
+ Financial Investigation
 
-## Project Structure
+![Financial Investigation](Docs/Screenshots/Financial-Investigation.png)
 
+ Dashboard
+
+![ARGUS Dashboard](Docs/Screenshots/Dashboard.png)
+
+ Transaction Analysis
+
+![Transaction Analysis](Docs/Screenshots/Transaction-Analysis.png)
+
+ Model Training And Evaluation
+
+![Model Training](Docs/Screenshots/Model-Training.png)
+
+ Money Flow Intelligence
+
+![Money Flow](Docs/Screenshots/Money-Flow.png)
+
+ Risk Intelligence
+
+![Risk Intelligence](Docs/Screenshots/Risk-Intelligence.png)
+
+ Individual Transaction Analysis
+
+![Individual Transaction Analysis](Docs/Screenshots/Individual-Transaction-Analysis.png)
+
+ Investigation Cases
+
+![Investigation Cases](Docs/Screenshots/Investigation-Cases.png)
+
+ Reports
+
+![Reports](Docs/Screenshots/Reports.png)
+
+
+
+ 🛠️ Technology Stack
+
+| Component | Technologies |
+|||
+| Frontend | React, TypeScript, Vite |
+| UI Framework | Tailwind CSS |
+| Backend | Python, FastAPI |
+| Data Processing | Pandas, NumPy |
+| Machine Learning | Scikit-learn, XGBoost |
+| Explainable AI | SHAP |
+| Graph Analytics | NetworkX |
+| Visualization | Recharts, React Flow |
+| API Communication | REST API |
+| Deployment | Vercel, Render |
+
+
+
+ 🏗️ System Architecture
+
+```text
+                    ARGUS PLATFORM
+                          |
+              +--+--+
+              |                       |
+          FRONTEND                 BACKEND
+       React + TypeScript           FastAPI
+              |                       |
+              +--+--+
+                          |
+                  DATA PROCESSING
+                          |
+                  MACHINE LEARNING
+                          |
+                   EXPLAINABLE AI
+                          |
+                   GRAPH ANALYTICS
+                          |
+                  RISK INTELLIGENCE
+                          |
+                INVESTIGATION ENGINE
+                          |
+                  REPORT GENERATION
 ```
-NyxTrace/
-├── frontend/                   # React + TypeScript frontend
-│   ├── src/
-│   │   ├── components/         # Reusable UI components
-│   │   │   └── ui/             # Core UI primitives
-│   │   ├── pages/              # Application pages (6 sections)
-│   │   ├── layouts/            # Page layout components
-│   │   ├── hooks/              # Custom React hooks
-│   │   ├── services/           # API service layer
-│   │   ├── types/              # TypeScript type definitions
-│   │   └── utils/              # Utility functions
-│   ├── public/
-│   ├── package.json
-│   ├── vite.config.ts
-│   ├── tailwind.config.js
-│   └── tsconfig.json
+
+
+
+ 📊 Core Modules
+
+| Module | Description |
+|||
+| Dashboard | Centralized overview of platform activity and system status. |
+| Transaction Analysis | Dataset processing, model training, evaluation, and predictions. |
+| Money Flow | Graph-based transaction relationship and path analysis. |
+| Risk Intelligence | Investigation risk assessment using available analytical evidence. |
+| Investigation Cases | Investigation case management and supporting information. |
+| Reports | Generation and management of downloadable PDF reports. |
+| About ARGUS | Project information, architecture, and technology details. |
+| System Status | Backend and analytical component readiness. |
+
+
+
+ 🤖 Machine Learning Pipeline
+
+ARGUS uses supervised machine learning to classify cryptocurrency transactions based on their associated features.
+
+ Workflow
+
+1. Upload transaction feature, class, and graph datasets.
+2. Validate and preprocess the uploaded data.
+3. Prepare labeled transaction records.
+4. Train and compare machine learning models.
+5. Evaluate model performance using classification metrics.
+6. Generate transaction-level predictions.
+7. Interpret selected predictions using explainability techniques.
+
+ Machine Learning Models
+
+- Logistic Regression
+- Random Forest
+- XGBoost
+- Soft-Voting Ensemble
+
+ Evaluation Metrics
+
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- PR-AUC
+- Confusion Matrix
+
+Model selection prioritizes held-out illicit-class F1, with PR-AUC used as a tie-breaker.
+
+ Explainable AI
+
+SHAP-based explanations help identify influential features contributing to model predictions.
+
+Where SHAP execution is unavailable, a feature-ablation fallback is used.
+
+These explanations describe model behavior and should not be interpreted as causal evidence.
+
+
+
+ 🔗 Graph Intelligence
+
+ARGUS uses NetworkX to construct and analyze transaction networks.
+
+Key capabilities include:
+
+- Transaction network construction.
+- Directed relationship analysis.
+- Upstream and downstream neighborhood exploration.
+- Shortest-path analysis.
+- Network statistics.
+- Suspicious-neighbor analysis.
+
+The Money Flow module enables investigators to explore transaction relationships through available graph connections.
+
+
+
+ ⚠️ Risk Intelligence
+
+ARGUS combines machine learning predictions and graph-derived evidence to support investigation prioritization.
+
+Risk scores are represented on a scale of 0–100.
+
+| Risk Level | Score |
+||:|
+| Low | 0–39.99 |
+| Medium | 40–69.99 |
+| High | 70–89.99 |
+| Critical | 90–100 |
+
+Risk assessments are analytical indicators and do not establish criminal activity.
+
+
+
+ 📂 Dataset
+
+ Elliptic++
+
+ARGUS uses the Elliptic++ cryptocurrency transaction graph dataset.
+
+| Dataset File | Description |
+|||
+| `txs_features.csv` | Transaction feature information |
+| `txs_classes.csv` | Transaction classification labels |
+| `txs_edgelist.csv` | Transaction relationship information |
+
+ Classification Labels
+
+| Label | Description |
+|||
+| 1 | Illicit |
+| 2 | Licit |
+| 3 | Unknown |
+
+Note: Elliptic++ represents cryptocurrency transaction activity, not conventional banking transactions. Dataset files are not included in this repository.
+
+
+
+ 📁 Project Structure
+
+```text
+ARGUS/
 │
-├── backend/                    # Python FastAPI backend
+├── backend/
 │   ├── app/
-│   │   ├── api/                # API route handlers
-│   │   │   ├── health.py       # Health check endpoint
-│   │   │   ├── analysis.py     # Analysis stats & status
-│   │   │   ├── ml.py           # Stage 3 training and inference API
-│   │   │   └── reports.py      # Reports listing
+│   │   ├── api/
+│   │   ├── core/
+│   │   ├── schemas/
 │   │   ├── services/
-│   │   │   └── ml_engine.py    # Chunked dataset training and predictions
-│   │   ├── core/               # Configuration and logging
-│   │   │   ├── config.py       # Pydantic settings
-│   │   │   └── logging.py      # Structured logging
-│   │   ├── schemas/            # Pydantic request/response schemas
-│   │   │   ├── common.py       # Shared response models
-│   │   │   └── analysis.py     # Analysis-specific models
-│   │   └── main.py             # FastAPI application entry point
-│   ├── requirements.txt
+│   │   └── main.py
 │   ├── tests/
-│   ├── .env.example
-│   └── .env                    # (not committed)
+│   ├── requirements.txt
+│   └── .env.example
 │
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── hooks/
+│   │   ├── layouts/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── types/
+│   │   └── utils/
+│   ├── package.json
+│   └── vite.config.ts
+│
+├── demo/
+│   ├── demo-dataset/
+│   ├── generate_demo_dataset.py
+│   ├── prepare_demo_run.py
+│   └── README.md
+│
+├── Docs/
+│   ├── Screenshots/
+│   │   ├── Financial-Investigation.png
+│   │   ├── Dashboard.png
+│   │   ├── Transaction-Analysis.png
+│   │   ├── Model-Training.png
+│   │   ├── Money-Flow.png
+│   │   ├── Risk-Intelligence.png
+│   │   ├── Individual-Transaction-Analysis.png
+│   │   ├── Investigation-Cases.png
+│   │   └── Reports.png
+│   ├── build_project_report.py
+│   ├── ARGUS_Project_Report.html
+│   └── ARGUS_Project_Report.pdf
+│
+├── render.yaml
 ├── README.md
 └── .gitignore
 ```
 
----
 
-## Getting Started
 
-### Prerequisites
+ ⚙️ Installation And Setup
 
-- **Node.js** 18+ and **pnpm** (or npm)
-- **Python** 3.11+
+ Prerequisites
+
+- Python 3.11+
+- Node.js 18+
+- npm
 - Git
 
----
-
-### Backend Setup
+ 1. Clone The Repository
 
 ```bash
-# Navigate to backend directory
+git clone https://github.com/sujankharvi167/Argus.git
+cd Argus
+```
+
+ 2. Backend Setup
+
+Navigate to the backend directory:
+
+```bash
 cd backend
+```
 
-# Create and activate virtual environment
+Create a virtual environment:
+
+```bash
 python -m venv .venv
+```
 
-# Windows (PowerShell)
+Activate the virtual environment on Windows:
+
+```powershell
 .venv\Scripts\Activate.ps1
+```
 
-# macOS / Linux
-source .venv/bin/activate
+Install dependencies:
 
-# Install dependencies
+```bash
 pip install -r requirements.txt
+```
 
-# Configure environment (already pre-configured for local dev)
-# Edit .env if you need to change ports or CORS origins
+Configure the environment variables using `.env.example`.
 
-# Start the development server
+Start the backend:
+
+```bash
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8001
 ```
 
-The API will be available at:
-- **API Base**: http://localhost:8001
-- **Swagger Docs**: http://localhost:8001/api/docs
-- **ReDoc**: http://localhost:8001/api/redoc
+Backend Endpoints:
 
----
+- API: `http://localhost:8001`
+- Swagger Documentation: `http://localhost:8001/api/docs`
+- ReDoc Documentation: `http://localhost:8001/api/redoc`
 
-### Frontend Setup
+ 3. Frontend Setup
+
+Open another terminal and navigate to the frontend directory:
 
 ```bash
-# Navigate to frontend directory
 cd frontend
-
-# Install dependencies
-pnpm install
-# or: npm install
-
-# Start the development server
-pnpm dev
-# or: npm run dev
 ```
 
-The frontend will be available at: **http://localhost:5173**
+Install dependencies:
 
-The Vite dev server proxies all `/api` requests to `http://localhost:8001`, so both services must be running simultaneously for full functionality. Set `NYXTRACE_API_TARGET` in `frontend/.env` to override the proxy target.
+```bash
+npm install
+```
 
----
+Start the frontend:
 
-## API Endpoints
+```bash
+npm run dev
+```
 
-| Method | Endpoint | Description | Status |
-|--------|----------|-------------|--------|
-| GET | `/` | Root — service info | ✅ |
-| GET | `/api/health` | Health check | ✅ |
-| GET | `/api/analysis/stats` | Platform statistics | ✅ (stub) |
-| GET | `/api/analysis/status` | Analysis pipeline status | ✅ (stub) |
-| POST | `/api/analysis/upload` | Upload and preprocess dataset CSVs | ✅ Stage 2 |
-| GET | `/api/analysis/dataset` | Latest processed dataset summary | ✅ Stage 2 |
-| GET | `/api/ml/readiness` | Check feature/class dataset readiness | ✅ Stage 3 |
-| GET | `/api/ml/status` | Model and training status | ✅ Stage 3 |
-| GET | `/api/ml/progress` | Background training progress | ✅ Stage 3 |
-| POST | `/api/ml/train` | Compare, evaluate, and persist ML models | ✅ Stage 3 |
-| GET | `/api/ml/evaluation` | Held-out model metrics | ✅ Stage 3 |
-| GET | `/api/ml/models` | Model comparison results | ✅ Stage 3 |
-| GET | `/api/ml/summary` | Dataset and prediction distribution statistics | ✅ Stage 3 |
-| GET | `/api/ml/predictions` | Paginated transaction predictions | ✅ Stage 3 |
-| GET | `/api/ml/suspicious` | Paginated predictions above illicit threshold | ✅ Stage 3 |
-| GET | `/api/ml/feature-importance` | Selected-model global feature importance | ✅ Stage 3 |
-| GET | `/api/ml/transactions/{id}/explanation` | Local SHAP transaction explanation (ablation fallback) | ✅ Stage 3 |
-| POST | `/api/graph/build` | Build the transaction graph from the edgelist | ✅ Stage 4 |
-| GET | `/api/graph/statistics` | Transaction network statistics | ✅ Stage 4 |
-| GET | `/api/graph/neighborhood/{id}` | Bounded upstream/downstream neighborhood | ✅ Stage 4 |
-| GET | `/api/graph/path` | Shortest money-flow path between two transactions | ✅ Stage 4 |
-| GET | `/api/risk/assessments` | Paginated investigation risk assessments | ✅ Stage 5 |
-| POST | `/api/risk/assess/bulk` | Assess a batch of transactions | ✅ Stage 5 |
-| GET | `/api/reports` | List investigation reports | ✅ Stage 6 |
-| GET | `/api/reports/{id}/download` | Download a generated PDF report | ✅ Stage 6 |
-| GET | `/api/docs` | Swagger UI | ✅ |
+Frontend:
 
-### Stage 3 Model Workflow
+`http://localhost:5173`
 
-Open **Transaction Analysis**, upload the Elliptic++ feature and class CSVs, then select **Train & evaluate**. Training compares class-weighted Logistic Regression and Random Forest models, an XGBoost gradient-boosted model, and a soft-voting ensemble that averages the Random Forest and XGBoost probabilities. When a reliable time-step field is present, the holdout is chronological; otherwise a reproducible stratified split is used. Only licit and illicit labels are supervised targets; unknown labels are excluded from training/evaluation and retained as ground truth for transaction predictions.
+Run both services simultaneously for complete application functionality.
 
-Training runs in the background; the page polls its progress and displays held-out metrics, model comparison, confusion matrix, global feature importance, paginated/sortable predictions, and local SHAP explanations. The model is selected by held-out illicit-class F1, with PR-AUC as the tie-breaker. ROC-AUC and PR-AUC are unavailable when the held-out split contains only one class.
 
-`GET /api/ml/transactions/{id}/explanation` returns additive SHAP attributions in illicit-probability space: TreeSHAP (interventional, probability output) for the random forest and permutation SHAP for the logistic pipeline, both evaluated against the training-median transaction, so attributions plus `base_value` reconstruct the predicted probability. The top 20 features by absolute attribution are returned with `shap_value`, `contribution`, `direction`, observed value, and training median; `explanation_type` is `shap` when attributions were produced. If SHAP cannot run in the deployed environment, the endpoint falls back to training-median feature ablation and sets `explanation_type` to `ablation`. Attributions are sensitivity estimates, not causal accounts. The selected model, preprocessing medians, feature order, model configurations, evaluation results, and batched predictions are stored under `backend/data/ml/` (ignored by Git); artifacts from a prior dataset are not served as current results.
 
-Investigation risk combines the ML probability with graph evidence and is reported on a **0–100** scale (weights 0.70 ML, 0.10 connectivity, 0.10 suspicious neighbours, 0.10 graph pattern), with bands low 0–39.99, medium 40–69.99, high 70–89.99 and critical 90–100. Assessments are versioned (`nyxtrace-risk-v2`); rows produced by an earlier scoring version are treated as outdated instead of being shown on the new scale.
+ 🔐 Environment Configuration
 
-Uploads accept up to three CSV files, with a 750 MB individual-file limit and an 800 MB combined limit. Files are streamed to disk and preprocessed in chunks; the frontend reports bytes sent separately from backend validation/processing. The Vite proxy allows two-hour uploads and targets port 8001 by default.
+ Backend
 
-Run the backend tests from `backend/` with `python -m unittest discover -s tests -p "test_*.py"` and build the frontend from `frontend/` with `npm run build`.
+Use `backend/.env.example` as the reference for backend environment variables.
 
----
+ Frontend
 
-## Application Sections
+Use `frontend/.env.example` to configure frontend settings.
 
-| Section | Path | Description | Stage |
-|---------|------|-------------|-------|
-| Dashboard | `/` | Platform overview and investigation workflow | ✅ Stage 1 |
-| Transaction Analysis | `/analysis` | Dataset upload, preprocessing, and model workflow | ✅ Stages 2–3 |
-| Money Flow Intelligence | `/money-flow` | Transaction network analysis and route tracing | ✅ Stage 4 |
-| Risk Intelligence | `/risk` | ML/graph investigation risk and analytics | ✅ Stage 5 |
-| Investigation Cases | `/cases` | Persistent investigation cases, notes, and history | ✅ Stage 5 |
-| Investigation Reports | `/reports` | PDF reports and compliance-preparation exports | ✅ Stage 6 |
-| About NyxTrace | `/about` | Platform overview, tech stack, and roadmap | ✅ Stage 1 |
+For production deployment, configure:
 
----
+```env
+VITE_API_BASE_URL=your_backend_api_url
+```
 
-## Datasets
+Never commit credentials, API keys, or actual environment files.
 
-### Elliptic++ (Primary)
-Bitcoin transaction graph dataset with labeled transaction nodes.
-- `txs_features.csv` — Transaction feature vectors with transaction ID and time-step fields; predictors are detected from the CSV schema
-- `txs_classes.csv` — Transaction labels: `1` (illicit), `2` (licit), `3` (unknown)
-- `txs_edgelist.csv` — Transaction graph edges
 
-### IBM AMLSim (Planned)
-Synthetic banking-style AML transaction data for realistic banking scenarios.
 
-> **Note**: Elliptic++ contains **cryptocurrency** transaction data, not conventional bank records.
-> Column schemas are inspected at preprocessing time — no hardcoded assumptions are made.
+ 🧪 Testing And Build
 
----
+ Backend Tests
 
-## Development Notes
+From the backend directory:
 
-- **Never commit `.env` files** — only `.env.example` is tracked.
-- **Dataset CSV files** are excluded from version control (see `.gitignore`) due to their size.
-- Backend and frontend are independently deployable services.
-- CORS is configured for local development; update `ALLOWED_ORIGINS` in `.env` for production.
-- Set `VITE_API_BASE_URL` in the frontend deployment environment to the public backend URL.
-- Render: use `render.yaml`; mount persistent storage at `/opt/render/project/src/backend/data` for datasets, models, SQLite databases, graph artifacts, and reports.
-- Vercel: deploy the `frontend/` directory and set `VITE_API_BASE_URL` to the public Render backend URL.
-- Local development continues to use the Vite proxy on port 8001.
-- Do not commit or push without explicit instruction.
+```bash
+python -m unittest discover -s tests -p "test_*.py"
+```
 
----
+ Frontend Production Build
 
-## License
+From the frontend directory:
 
-This project is developed for research and portfolio purposes.  
-© 2024 All rights reserved.
+```bash
+npm run build
+```
+
+
+
+ ☁️ Deployment
+
+ARGUS supports separate frontend and backend deployment.
+
+| Component | Platform |
+|||
+| Frontend | Vercel |
+| Backend | Render |
+
+The repository includes `render.yaml` for backend deployment configuration.
+
+Production deployment requires appropriate API configuration, CORS settings, persistent storage, and environment variables.
+
+
+
+ 🔮 Future Enhancements
+
+- Integration with additional financial crime datasets.
+- Synthetic banking transaction analysis.
+- Advanced graph-based anomaly detection.
+- Improved investigation prioritization.
+- Enhanced transaction relationship visualization.
+- Expanded investigation and compliance reporting.
+
+
+
+ 📌 Project Information
+
+| Attribute | Details |
+|||
+| Project Name | ARGUS |
+| Project Title | Machine Learning Powered Money Laundering Detection and Investigation Platform |
+| Domain | FinTech / Financial Crime Intelligence |
+| Repository | [ARGUS GitHub Repository](https://github.com/sujankharvi167/Argus) |
+| Tagline | Every Transaction Leaves a Trace. |
+
+
+
+ 📜 Disclaimer
+
+ARGUS is developed for educational, research, and portfolio purposes.
+
+Machine learning predictions and investigation outputs are intended to support analytical workflows. They must not be treated as definitive evidence of financial crime or as a substitute for professional investigation.
