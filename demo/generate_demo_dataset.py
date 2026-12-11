@@ -1,4 +1,4 @@
-"""Generate a small synthetic AML demo dataset for NyxTrace.
+"""Generate a small synthetic AML demo dataset for ARGUS.
 
 This is DEMO DATA ONLY. It mimics the shape of the Elliptic++ transaction
 dataset (txs_features / txs_classes / txs_edgelist) so the real pipeline,
@@ -44,7 +44,7 @@ SIGNAL_FEATURES = {"Local_feature_1", "Local_feature_2", "Local_feature_3", "Loc
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate a synthetic NyxTrace demo dataset.")
+    parser = argparse.ArgumentParser(description="Generate a synthetic ARGUS demo dataset.")
     parser.add_argument("--nodes", type=int, default=1600, help="number of transactions (default 1600)")
     parser.add_argument("--seed", type=int, default=7, help="random seed (default 7)")
     parser.add_argument("--out", type=str, default="", help="output directory (default demo/demo-dataset)")

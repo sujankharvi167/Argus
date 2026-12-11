@@ -1,4 +1,4 @@
-# NyxTrace demo kit
+# ARGUS demo kit
 
 Two ways to demo. Both use the real application pipeline — nothing is faked in the UI.
 

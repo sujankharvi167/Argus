@@ -1,4 +1,4 @@
-NyxTrace demo cheat sheet (synthetic demo dataset)
+ARGUS demo cheat sheet (synthetic demo dataset)
 ====================================================
 
 Highest-risk transactions

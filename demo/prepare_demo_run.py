@@ -1,4 +1,4 @@
-"""Stage the NyxTrace demo run in one command.
+"""Stage the ARGUS demo run in one command.
 
 Uploads demo/demo-dataset/*.csv, trains the models, builds the graph, scores a
 spread of transactions across all risk bands, and prints a cheat sheet of IDs
@@ -91,7 +91,7 @@ def assess(base: str, transaction_ids: list[str]) -> int:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Stage the NyxTrace demo dataset run.")
+    parser = argparse.ArgumentParser(description="Stage the ARGUS demo dataset run.")
     parser.add_argument("--base", default="http://127.0.0.1:8001/api")
     args = parser.parse_args()
     base = args.base.rstrip("/")
@@ -136,7 +136,7 @@ def main() -> None:
                               "&sort_by=illicit_probability&sort_order=desc")["data"]["items"]
 
     cheat_sheet = DATASET_DIR / "demo-ids.txt"
-    lines = ["NyxTrace demo cheat sheet (synthetic demo dataset)", "=" * 52, ""]
+    lines = ["ARGUS demo cheat sheet (synthetic demo dataset)", "=" * 52, ""]
     lines.append("Highest-risk transactions")
     for row in top:
         lines.append(f"  {row['transaction_id']:>10}  {row['combined_risk_score']:>6}/100  "
