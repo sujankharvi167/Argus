@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>NyxTrace · Project Report</title>
+<title>ARGUS · Project Report</title>
 <style>
     :root { color-scheme: light; }
     * { box-sizing: border-box; }
@@ -78,7 +78,7 @@
     <div class="cover">
       <div class="cover-top">
         <p class="eyebrow">Mini project report · Financial crime analytics</p>
-        <h1>NyxTrace</h1>
+        <h1>ARGUS</h1>
         <p class="lede">An end-to-end financial-crime intelligence platform: dataset processing, supervised
         detection with explainable machine learning, transaction-graph analytics, weighted risk scoring,
         investigation casework and PDF reporting.</p>
@@ -100,7 +100,7 @@
     
 <div class="section page-break"><h2><span class="num">·</span>Contents</h2><div class='toc'><div class='toc-row'><span>1. Executive summary</span></div><div class='toc-row'><span>2. Problem statement and objectives</span></div><div class='toc-row'><span>3. Dataset and data model</span></div><div class='toc-row'><span>4. System architecture</span></div><div class='toc-row'><span>5. End-to-end processing pipeline</span></div><div class='toc-row'><span>6. Machine learning design and results</span></div><div class='toc-row'><span>7. Explainability with SHAP</span></div><div class='toc-row'><span>8. Graph intelligence</span></div><div class='toc-row'><span>9. Risk scoring engine</span></div><div class='toc-row'><span>10. Case management and reporting</span></div><div class='toc-row'><span>11. API reference</span></div><div class='toc-row'><span>12. Frontend and design system</span></div><div class='toc-row'><span>13. Implementation journey and challenges</span></div><div class='toc-row'><span>14. Testing and verification</span></div><div class='toc-row'><span>15. Limitations and future work</span></div><div class='toc-row'><span>16. Conclusion</span></div><div class='toc-row'><span>A. Appendix · running the system</span></div><div class='toc-row'><span>B. Appendix · demo kit</span></div></div></div>
 <section class='section page-break'><h2><span class='num'>1</span>Executive summary</h2>
-      <p>NyxTrace is a full-stack platform that takes raw blockchain transaction exports and turns them into
+      <p>ARGUS is a full-stack platform that takes raw blockchain transaction exports and turns them into
       ranked, explainable investigation leads. It was built against a six-stage brief: foundation, dataset
       processing, machine learning, graph intelligence, risk and investigation, and reporting.</p>
       <p>The final system runs on the public <strong>Elliptic++</strong> dataset — 203,769
@@ -533,7 +533,7 @@
       <p>None of these require architectural change: each fits behind an existing service boundary, which was
       the point of keeping the domain layers separate.</p>
     </section><section class='section page-break'><h2><span class='num'>16</span>Conclusion</h2>
-      <p>NyxTrace delivers all six stages as one working system rather than six disconnected notebooks: real
+      <p>ARGUS delivers all six stages as one working system rather than six disconnected notebooks: real
       data ingestion, four compared models with a defensible selection rule, additive explanations, graph
       typologies, a transparent risk score, investigation casework and PDF reporting.</p>
       <p>The most useful engineering outcome is not the accuracy figure. It is that every number the interface

@@ -1,4 +1,4 @@
-"""Build the NyxTrace project report as a print-ready HTML page, then PDF.
+"""Build the ARGUS project report as a print-ready HTML page, then PDF.
 
 All diagrams are generated SVG from the code below - no stock photography, no
 external assets. Metrics are read from the persisted training results so the
@@ -7,8 +7,8 @@ report cannot drift from the running system.
     python docs/build_project_report.py
 
 Outputs:
-    docs/NyxTrace_Project_Report.html
-    docs/NyxTrace_Project_Report.pdf   (printed with Edge/Chrome headless)
+    docs/ARGUS_Project_Report.html
+    docs/ARGUS_Project_Report.pdf   (printed with Edge/Chrome headless)
 """
 
 from __future__ import annotations
@@ -581,7 +581,7 @@ def build_html(f: dict) -> str:
     <div class="cover">
       <div class="cover-top">
         <p class="eyebrow">Mini project report · Financial crime analytics</p>
-        <h1>NyxTrace</h1>
+        <h1>ARGUS</h1>
         <p class="lede">An end-to-end financial-crime intelligence platform: dataset processing, supervised
         detection with explainable machine learning, transaction-graph analytics, weighted risk scoring,
         investigation casework and PDF reporting.</p>
@@ -627,7 +627,7 @@ def build_html(f: dict) -> str:
     ) + "</div>"
 
     s1 = section("1", "Executive summary", f"""
-      <p>NyxTrace is a full-stack platform that takes raw blockchain transaction exports and turns them into
+      <p>ARGUS is a full-stack platform that takes raw blockchain transaction exports and turns them into
       ranked, explainable investigation leads. It was built against a six-stage brief: foundation, dataset
       processing, machine learning, graph intelligence, risk and investigation, and reporting.</p>
       <p>The final system runs on the public <strong>Elliptic++</strong> dataset — {f['transactions']:,}
@@ -1090,7 +1090,7 @@ def build_html(f: dict) -> str:
     """, break_before=True)
 
     s16 = section("16", "Conclusion", f"""
-      <p>NyxTrace delivers all six stages as one working system rather than six disconnected notebooks: real
+      <p>ARGUS delivers all six stages as one working system rather than six disconnected notebooks: real
       data ingestion, four compared models with a defensible selection rule, additive explanations, graph
       typologies, a transparent risk score, investigation casework and PDF reporting.</p>
       <p>The most useful engineering outcome is not the accuracy figure. It is that every number the interface
@@ -1142,7 +1142,7 @@ npm run dev -- --host 127.0.0.1 --port 5173</code></pre>
     html = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>NyxTrace · Project Report</title>
+<title>ARGUS · Project Report</title>
 <style>{css}</style></head>
 <body><div class="page">
 {cover}
@@ -1177,7 +1177,7 @@ def main() -> None:
     DOCS.mkdir(parents=True, exist_ok=True)
     facts = load_facts()
     html = build_html(facts)
-    html_path = DOCS / "NyxTrace_Project_Report.html"
+    html_path = DOCS / "ARGUS_Project_Report.html"
     html_path.write_text(html, encoding="utf-8")
     print(f"HTML   {html_path} ({html_path.stat().st_size / 1024:.0f} KB)")
 
@@ -1185,7 +1185,7 @@ def main() -> None:
     if not browser:
         print("No Chrome/Edge found — open the HTML and print to PDF manually.")
         return
-    pdf_path = DOCS / "NyxTrace_Project_Report.pdf"
+    pdf_path = DOCS / "ARGUS_Project_Report.pdf"
     command = [
         browser,
         "--headless=new",
