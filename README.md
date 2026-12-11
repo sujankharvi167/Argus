@@ -21,43 +21,43 @@ Combining machine learning, explainable AI, graph analytics, and full-stack engi
 - Report Generation: Automated PDF reports for transaction analysis and investigations.
 
 
- 🖥️ Application Screenshots
+ 🖥️ Application screenshots
 
  Financial Investigation
 
-![Financial Investigation](Docs/Screenshots/Financial-Investigation.png)
+![Financial Investigation](Docs/screenshots/Financial-Investigation.png)
 
  Dashboard
 
-![ARGUS Dashboard](Docs/Screenshots/Dashboard.png)
+![ARGUS Dashboard](Docs/screenshots/Dashboard.png)
 
  Transaction Analysis
 
-![Transaction Analysis](Docs/Screenshots/Transaction-Analysis.png)
+![Transaction Analysis](Docs/screenshots/Transaction-Analysis.png)
 
  Model Training And Evaluation
 
-![Model Training](Docs/Screenshots/Model-Training.png)
+![Model Training](Docs/screenshots/Model-Training.png)
 
  Money Flow Intelligence
 
-![Money Flow](Docs/Screenshots/Money-Flow.png)
+![Money Flow](Docs/screenshots/Money-Flow.png)
 
  Risk Intelligence
 
-![Risk Intelligence](Docs/Screenshots/Risk-Intelligence.png)
+![Risk Intelligence](Docs/screenshots/Risk-Intelligence.png)
 
  Individual Transaction Analysis
 
-![Individual Transaction Analysis](Docs/Screenshots/Individual-Transaction-Analysis.png)
+![Individual Transaction Analysis](Docs/screenshots/Individual-Transaction-Analysis.png)
 
  Investigation Cases
 
-![Investigation Cases](Docs/Screenshots/Investigation-Cases.png)
+![Investigation Cases](Docs/screenshots/Investigation-Cases.png)
 
  Reports
 
-![Reports](Docs/Screenshots/Reports.png)
+![Reports](Docs/screenshots/Reports.png)
 
 
 
@@ -258,7 +258,7 @@ ARGUS/
 │   └── README.md
 │
 ├── Docs/
-│   ├── Screenshots/
+│   ├── screenshots/
 │   │   ├── Financial-Investigation.png
 │   │   ├── Dashboard.png
 │   │   ├── Transaction-Analysis.png
