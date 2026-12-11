@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 64">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 32C12 20.5 20.5 14 32 14s20 6.5 26 18c-6 11.5-14.5 18-26 18S12 43.5 6 32Z" stroke="#397B68" stroke-width="4"/>
+    <circle cx="32" cy="32" r="10" stroke="#397B68" stroke-width="3"/>
+    <circle cx="32" cy="32" r="4.5" fill="#397B68" stroke="#397B68" stroke-width="2"/>
+    <circle cx="32" cy="32" r="1.8" fill="#A87A22" stroke="none"/>
+  </g>
+  <g fill="#A87A22">
+    <circle cx="14" cy="23" r="2.6"/>
+    <circle cx="50" cy="23" r="2.6"/>
+    <circle cx="14" cy="41" r="2.6"/>
+    <circle cx="50" cy="41" r="2.6"/>
+  </g>
+  <text x="70" y="38" fill="#1F2D29" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="4">ARGUS</text>
+</svg>
