@@ -9,7 +9,6 @@ import {
   Info,
   PanelLeftClose,
   PanelLeftOpen,
-  Activity,
   BriefcaseBusiness,
   Menu,
   X,
@@ -26,7 +25,7 @@ const NAV_ITEMS = [
   { label: 'Risk Intelligence',    path: '/risk',       icon: ShieldAlert     },
   { label: 'Investigation Cases',  path: '/cases',      icon: BriefcaseBusiness },
   { label: 'Reports',              path: '/reports',    icon: FileText        },
-  { label: 'About NyxTrace',       path: '/about',      icon: Info            },
+  { label: 'About ARGUS',          path: '/about',      icon: Info            },
 ];
 
 interface AppLayoutProps {
@@ -162,13 +161,11 @@ export const AppLayout: React.FC<AppLayoutProps> = ({ children }) => {
         )}
       >
         <div className={cn('flex h-[68px] flex-shrink-0 items-center gap-3 border-b border-line px-5', collapsed && 'justify-center px-0')}>
-          <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-brand">
-            <Activity className="h-[18px] w-[18px] text-white" strokeWidth={2} />
-          </div>
+          <img src="/argus-icon.svg" alt="" className="h-9 w-9 flex-shrink-0" />
           {!collapsed && (
             <div className="min-w-0">
-              <p className="text-[15px] font-semibold leading-none tracking-tight text-ink">NyxTrace</p>
-              <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.14em] text-muted">Financial Intelligence</p>
+              <p className="text-[15px] font-semibold leading-none tracking-tight text-ink">ARGUS</p>
+              <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.14em] text-muted">Investigation Platform</p>
             </div>
           )}
         </div>
@@ -204,12 +201,10 @@ export const AppLayout: React.FC<AppLayoutProps> = ({ children }) => {
       >
         <div className="flex h-[68px] items-center justify-between border-b border-line px-5">
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-brand">
-              <Activity className="h-[18px] w-[18px] text-white" strokeWidth={2} />
-            </div>
+            <img src="/argus-icon.svg" alt="" className="h-9 w-9" />
             <div>
-              <p className="text-[15px] font-semibold leading-none tracking-tight text-ink">NyxTrace</p>
-              <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.14em] text-muted">Financial Intelligence</p>
+              <p className="text-[15px] font-semibold leading-none tracking-tight text-ink">ARGUS</p>
+              <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.14em] text-muted">Investigation Platform</p>
             </div>
           </div>
           <button onClick={() => setMobileOpen(false)} aria-label="Close navigation" className="btn-ghost p-2">
@@ -235,12 +230,12 @@ export const AppLayout: React.FC<AppLayoutProps> = ({ children }) => {
           </button>
 
           <div className="min-w-0 flex-1">
-            <p className="truncate text-[13.5px] font-medium text-ink">{current?.label ?? 'NyxTrace'}</p>
-            <p className="hidden text-2xs text-muted sm:block">Elliptic++ financial crime intelligence</p>
+            <p className="truncate text-[13.5px] font-medium text-ink">{current?.label ?? 'ARGUS'}</p>
+            <p className="hidden text-2xs text-muted sm:block">Financial crime investigation platform</p>
           </div>
 
           <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full border border-line bg-mist">
-            <span className="text-[11px] font-semibold tracking-wide text-brand-deep">NT</span>
+            <span className="text-[11px] font-semibold tracking-wide text-brand-deep">A</span>
           </div>
         </header>
 
