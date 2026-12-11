@@ -62,7 +62,7 @@ async function request<T>(path: string, options?: RequestInit): Promise<T> {
     });
   } catch (error) {
     throw new APIError(
-      `Could not connect to the NyxTrace API. Confirm the backend is running on port 8001 and the Vite proxy is reachable. ${
+      `Could not connect to the ARGUS API. Confirm the backend is running on port 8001 and the Vite proxy is reachable. ${
         error instanceof Error ? error.message : ''
       }`.trim(),
       0,
@@ -142,7 +142,7 @@ export const api = {
           }
         };
         xhr.onerror = () => finish(() => reject(new APIError(
-          'Could not reach the NyxTrace upload endpoint. Confirm the backend is running on port 8001 and the Vite proxy targets that port.',
+          'Could not reach the ARGUS upload endpoint. Confirm the backend is running on port 8001 and the Vite proxy targets that port.',
           0,
         )));
         xhr.ontimeout = () => finish(() => reject(new APIError(
